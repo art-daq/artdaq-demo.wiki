@@ -17,9 +17,9 @@ the basis for their own experiment-specific *artdaq* repositories.
 ## External Package Changes
 
 -   [artdaq_core_demo
-    v1_06_02](https://cdcvs.fnal.gov/redmine/projects/artdaq-core-demo/wiki/Artdaq_core_demo_Release_Notes_10602)
+    v1_06_02](https://github.com/art-daq/artdaq-core-demo/wiki/Artdaq_core_demo_Release_Notes_10602)
 -   [artdaq
-    v2_02_01](https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Release_Notes_20201)
+    v2_02_01](https://github.com/art-daq/artdaq/wiki/Release_Notes_20201)
 
 ## *artdaq_demo* v2_09_02
 

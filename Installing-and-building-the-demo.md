@@ -56,7 +56,7 @@ for example:
     cd $HOME ; mkdir artdaq-demo-base ; cd artdaq-demo-base
 
 1.  Get the artdaq-demo quick-start script off the web. To do this, run:
-        wget https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/repository/revisions/develop/raw/tools/quick-mrb-start.sh
+        wget https://github.com/art-daq/artdaq-demo/repository/revisions/develop/raw/tools/quick-mrb-start.sh
 
     (if wget failed, try to enable `--no-check-certificate`)  
     and make it executable:

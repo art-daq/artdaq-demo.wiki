@@ -15,7 +15,7 @@ We’ll start off by looking at a struct artdaq-demo defines which will
 provide its users with build information about artdaq-demo, and use it
 to create a similar structure for your own artdaq-based DAQ package. If
 you take a look at the
-[artdaq-demo/BuildInfo](https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/repository/revisions/develop/show/artdaq-demo/BuildInfo)
+[artdaq-demo/BuildInfo](https://github.com/art-daq/artdaq-demo/repository/revisions/develop/show/artdaq-demo/BuildInfo)
 directory, you’ll see three files: GetPackageBuildInfo.hh,
 GetPackageBuildInfo.cc.in, and CMakeLists.txt. These files define a
 struct called “GetPackageBuildInfo” within the artdaq-demo package’s

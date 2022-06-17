@@ -3,7 +3,7 @@
 # New “example systems” are contained in the daqInterface repository
 
 See
-https://cdcvs.fnal.gov/redmine/projects/artdaq-utilities/repository/daqinterface/revisions/develop/show/simple_test_config  
+https://github.com/art-daq/artdaq-utilities/repository/daqinterface/revisions/develop/show/simple_test_config  
 Some of these configurations are used in artdaq
 [[artdaq:Artdaq_Release_testing_documentation_and_results#DAQInterface
 Example Configurations\|release testing]]  
@@ -26,7 +26,7 @@ to use a program called DAQInterface; for actual experiments using an
 artdaq-based system specific to their hardware and analysis needs rather
 than artdaq-demo, a bit of configuration is needed, as described on the
 [DAQInterface
-wiki](https://cdcvs.fnal.gov/redmine/projects/artdaq-utilities/wiki/Artdaq-daqinterface).
+wiki](https://github.com/art-daq/artdaq_utilities/wiki/Artdaq-daqinterface).
 However, the good news is that when you installed artdaq-demo, not only
 was DAQInterface installed as well, but it was configured automatically
 to work with artdaq-demo. In other words, the instructions given in the
@@ -39,7 +39,7 @@ immediately, first do the following:
   
 …and then take up the instructions on the DAQInterface wiki from the
 section “A First Walkthrough”,
-https://cdcvs.fnal.gov/redmine/projects/artdaq-utilities/wiki/Artdaq-daqinterface#A-first-walkthrough.
+https://github.com/art-daq/artdaq_utilities/wiki/Artdaq-daqinterface#A-first-walkthrough.
 
 Or, you can use run_demo.sh as described next.
 
@@ -50,7 +50,7 @@ Or, you can use run_demo.sh as described next.
 
 <configuration> is one of the sub-directories in the
 [daqinterface/simple_test_config
-directory](https://cdcvs.fnal.gov/redmine/projects/artdaq-utilities/repository/daqinterface/revisions/develop/show/simple_test_config).  
+directory](https://github.com/art-daq/artdaq-utilities/repository/daqinterface/revisions/develop/show/simple_test_config).  
 <components> is one of the “components” in the first column of
 docs/known_boardreaders_list_example files.  
 For example:
@@ -234,5 +234,5 @@ capable of. To learn how to run a DAQ system with different numbers of
 artdaq processes running on different hosts, potentially using
 artdaq-based systems different than artdaq-demo, take a look at the
 DAQInterface documentation,
-https://cdcvs.fnal.gov/redmine/projects/artdaq-utilities/wiki/Artdaq-daqinterface
+https://github.com/art-daq/artdaq_utilities/wiki/Artdaq-daqinterface
 .

@@ -29,7 +29,7 @@ artdaq-utilities-daqinterface is downloaded, which contains an
 application called “DAQInterface”. DAQInterface is designed to make it
 simple to configure and run artdaq-based DAQ systems. As described on
 its
-[wiki](https://cdcvs.fnal.gov/redmine/projects/artdaq-utilities/wiki/Artdaq-daqinterface)
+[wiki](https://github.com/art-daq/artdaq_utilities/wiki/Artdaq-daqinterface)
 it can be used to run any type of artdaq-based DAQ system. However, the
 one installed alongside artdaq-demo is configured to work with
 artdaq-demo. DAQInterface will allow us to experience a full DAQ system

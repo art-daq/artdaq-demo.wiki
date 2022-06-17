@@ -381,7 +381,7 @@ thread which runs in the fragment generator and which listens for
 object simply carries with it the sequence ID of the event it’s
 requesting, a timestamp, and a header checksum (RequestPacket is defined
 in
-https://cdcvs.fnal.gov/redmine/projects/artdaq/repository/revisions/develop/entry/artdaq/DAQrate/detail/RequestMessage.hh
+https://github.com/art-daq/artdaq/repository/revisions/develop/entry/artdaq/DAQrate/detail/RequestMessage.hh
 ). In the documentation below, when a fragment generator is described as
 “receiving a request”, what’s technically meant is that the fragment
 generator has received a request in the form of an instance of

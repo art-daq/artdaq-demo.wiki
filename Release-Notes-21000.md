@@ -20,9 +20,9 @@ been resolved between the v2_09_03 tag and the v2_10_00 tag.
 ## External Package Changes
 
 -   [artdaq_core_demo
-    v1_06_03](https://cdcvs.fnal.gov/redmine/projects/artdaq-core-demo/wiki/Artdaq_core_demo_Release_Notes_10603)
+    v1_06_03](https://github.com/art-daq/artdaq-core-demo/wiki/Artdaq_core_demo_Release_Notes_10603)
 -   [artdaq
-    v2_03_00](https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Release_Notes_20200)
+    v2_03_00](https://github.com/art-daq/artdaq/wiki/Release_Notes_20200)
 
 ## *artdaq_demo* v2_10_00
 

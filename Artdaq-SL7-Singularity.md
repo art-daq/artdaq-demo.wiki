@@ -4781,7 +4781,7 @@ following command:
 
     cd ~/work/artdaqPrj/demo2   # mkdir if appropriate
     rm -fr *;                         : clean;\
-    wget https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/repository/revisions/develop/raw/tools/quick-mrb-start.sh;\
+    wget https://github.com/art-daq/artdaq-demo/repository/revisions/develop/raw/tools/quick-mrb-start.sh;\
     chmod +x quick-mrb-start.sh;\
     ./quick-mrb-start.sh    # use the latest tagged version of artdaq_demo
 
@@ -4790,10 +4790,10 @@ following command:
     $ cd ~/work/artdaqPrj/demo2   # mkdir if appropriate
     --2019-07-25_12:55:26--
     $ rm -fr *;                         : clean;\
-    > wget https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/repository/revisions/develop/raw/tools/quick-mrb-start.sh;\
+    > wget https://github.com/art-daq/artdaq-demo/repository/revisions/develop/raw/tools/quick-mrb-start.sh;\
     > chmod +x quick-mrb-start.sh;\
     > ./quick-mrb-start.sh    # use the latest tagged version of artdaq_demo
-    --2019-07-25 12:55:26--  https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/repository/revisions/develop/raw/tools/quick-mrb-start.sh
+    --2019-07-25 12:55:26--  https://github.com/art-daq/artdaq-demo/repository/revisions/develop/raw/tools/quick-mrb-start.sh
     Resolving cdcvs.fnal.gov (cdcvs.fnal.gov)... 131.225.108.132
     Connecting to cdcvs.fnal.gov (cdcvs.fnal.gov)|131.225.108.132|:443... connected.
     HTTP request sent, awaiting response... 200 OK
@@ -4806,7 +4806,7 @@ following command:
 
     Cloning cetpkgsupport to determine current OS
     Cloning into 'cetpkgsupport'...
-    --2019-07-25 12:55:27--  https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/repository/revisions/develop/raw/ups/product_deps
+    --2019-07-25 12:55:27--  https://github.com/art-daq/artdaq-demo/repository/revisions/develop/raw/ups/product_deps
     Resolving cdcvs.fnal.gov (cdcvs.fnal.gov)... 131.225.108.132
     Connecting to cdcvs.fnal.gov (cdcvs.fnal.gov)|131.225.108.132|:443... connected.
     HTTP request sent, awaiting response... 200 OK
@@ -4817,7 +4817,7 @@ following command:
 
     2019-07-25 12:55:27 (117 MB/s) - 'product_deps' saved [2168]
 
-    --2019-07-25 12:55:27--  https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/repository/revisions/v3_05_00/raw/ups/product_deps
+    --2019-07-25 12:55:27--  https://github.com/art-daq/artdaq-demo/repository/revisions/v3_05_00/raw/ups/product_deps
     Resolving cdcvs.fnal.gov (cdcvs.fnal.gov)... 131.225.108.132
     Connecting to cdcvs.fnal.gov (cdcvs.fnal.gov)|131.225.108.132|:443... connected.
     HTTP request sent, awaiting response... 200 OK
@@ -6006,10 +6006,10 @@ following command:
     ------------------------------------
 
     artdaq-demo has been installed correctly. Please see: 
-    https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/wiki/Running_a_sample_artdaq-demo_system
+    https://github.com/art-daq/artdaq-demo/wiki/Running_a_sample_artdaq-demo_system
     for instructions on how to run, or re-run this script with the --run-demo option
 
-    Will now install DAQInterface as described at https://cdcvs.fnal.gov/redmine/projects/artdaq-utilities/wiki/Artdaq-daqinterface...
+    Will now install DAQInterface as described at https://github.com/art-daq/artdaq_utilities/wiki/Artdaq-daqinterface...
     Cloning into 'artdaq-utilities-daqinterface'...
     ~/work/artdaqPrj/demo2/artdaq-utilities-daqinterface
     Checking out version v3_05_00 of artdaq_daqinterface
@@ -6053,7 +6053,7 @@ following command:
     * To launch, just type "DAQInterface &" (excluding quotes, ampersand optional)
     * Output will be logged in /tmp/daqinterface_ron/DAQInterface_partition<N>.log, where <N> 
       is the partition the DAQInterface instance is on
-    * Help is available at https://cdcvs.fnal.gov/redmine/projects/artdaq-utilities/wiki/Artdaq-daqinterface
+    * Help is available at https://github.com/art-daq/artdaq_utilities/wiki/Artdaq-daqinterface
 
     if [[ -n $DAQINTERFACE_MESSAGEFACILITY_FHICL ]]; then msgfacfile=$DAQINTERFACE_MESSAGEFACILITY_FHICL ; else msgfacfile=MessageFacility.fcl ; fi
     if [[ -e $msgfacfile ]]; then sed -r -i  "s/(host\s*:\s*)\"\S+\"/\1\""$HOSTNAME"\"/g" $msgfacfile ; fi

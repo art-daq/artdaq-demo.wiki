@@ -23,7 +23,7 @@ Before running the above “podman run” command, one could:
     # from someplace within/under your home directory...
     mkdir artdaq_demo
     cd artdaq_demo
-    wget https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/repository/revisions/develop/raw/tools/quick-mrb-start.sh
+    wget https://github.com/art-daq/artdaq-demo/repository/revisions/develop/raw/tools/quick-mrb-start.sh
     chmod +x quick-mrb-start.sh
 
   
