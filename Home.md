@@ -9,7 +9,7 @@ which is [[artdaq-ready]], execute these commands:*
 
 OR
 
-    wget https://raw.githubusercontent.com/art-daq/artdaq_demo/develop/tools/quick-start.sh
+    wget https://raw.githubusercontent.com/art-daq/artdaq_demo/develop/tools/quick-mrb-start.sh
     chmod +x quick-mrb-start.sh
     ./quick-mrb-start.sh --run-demo --tag=v3_08_00
 
