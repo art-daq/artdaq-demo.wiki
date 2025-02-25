@@ -11,7 +11,9 @@ which is [[artdaq-ready]], execute these commands:*
                            --develop
 Then
     . setupARTDAQDEMO
-  
+ 
+* to list versions: ls /cvmfs/fermilab.opensciencegrid.org/products/artdaq/spack_areas
+
 *…to execute the downloading, building, and the running of the demo; the
 total space taken will be about 9 GB. Installation on Fermilab hosts
 takes about 5 minutes, though on other systems this may take longer
