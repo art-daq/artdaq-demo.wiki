@@ -13,7 +13,7 @@ Then
     . setupARTDAQDEMO
  
 * to list versions: ls /cvmfs/fermilab.opensciencegrid.org/products/artdaq/spack_areas
-* check for and remove ~/.spack if there are problems
+* check for and remove ~/.spack if there are problems or if you want to be proactive.
 
 *…to execute the downloading, building, and the running of the demo; the
 total space taken will be about 9 GB. Installation on Fermilab hosts
