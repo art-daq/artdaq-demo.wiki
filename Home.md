@@ -3,16 +3,14 @@
 *Prologue: if you just want to see something run, and you’re on a system
 which is [[artdaq-ready]], execute these commands:*
 
-    wget https://artdaq.fnal.gov/get_artdaq.sh
-    chmod +x get_artdaq.sh
-    ./get_artdaq.sh
-
-OR
-
-    wget https://raw.githubusercontent.com/art-daq/artdaq_demo/develop/tools/quick-mrb-start.sh
-    chmod +x quick-mrb-start.sh
-    ./quick-mrb-start.sh --run-demo --tag=v3_08_00
-
+    wget https://raw.githubusercontent.com/art-daq/artdaq_demo/develop/tools/quick-spack-start.sh
+    chmod +x quick-spack-start.sh
+    ./quick-spack-start.sh        # get latest
+ OR 
+    ./quick-spack-start.sh --upstream /cvmfs/fermilab.opensciencegrid.org/products/artdaq/spack_areas/artdaq-v3_16_00 \
+                           --develop
+Then
+    . setupARTDAQDEMO
   
 *…to execute the downloading, building, and the running of the demo; the
 total space taken will be about 9 GB. Installation on Fermilab hosts
