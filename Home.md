@@ -3,11 +3,12 @@
 *Prologue: if you just want to see something run, and you’re on a system
 which is [[artdaq-ready]], execute these commands:*
 
-    `wget https://raw.githubusercontent.com/art-daq/artdaq_demo/develop/tools/quick-spack-start.sh`
-    `chmod +x quick-spack-start.sh`
-    `./quick-spack-start.sh        # get latest`
- OR 
-`./quick-spack-start.sh --upstream /cvmfs/fermilab.opensciencegrid.org/products/artdaq/spack_areas/artdaq-v3_16_00 --develop`
+    wget https://raw.githubusercontent.com/art-daq/artdaq_demo/develop/tools/quick-spack-start.sh   
+    chmod +x quick-spack-start.sh   
+    ./quick-spack-start.sh        # get latest
+OR  
+
+    ./quick-spack-start.sh --upstream /cvmfs/fermilab.opensciencegrid.org/products/artdaq/spack_areas/artdaq-v3_16_00 --develop
 
 Then
     . setupARTDAQDEMO
