@@ -8,13 +8,18 @@ which is [[artdaq-ready]], execute these commands:*
     ./quick-spack-start.sh        # get latest
 OR  
 
-    ./quick-spack-start.sh --upstream /cvmfs/fermilab.opensciencegrid.org/products/artdaq/spack_areas/artdaq-v3_16_00 --develop
+    ./quick-spack-start.sh --develop
 
 Then
-    . setupARTDAQDEMO
+
+    source setupARTDAQDEMO
  
-* to list versions: ls /cvmfs/fermilab.opensciencegrid.org/products/artdaq/spack_areas
+* to list versions: ls /cvmfs/fermilab.opensciencegrid.org/products/artdaq/spack_*
+  * Each supported Spack version has its own directory containing product directories (e.g. spack_v0.28/artdaq-v4_05_00)
+  * These (or local Spack areas) can be included using the --upstream argument to quick-spack-start.sh
 * check for and remove ~/.spack if there are problems or if you want to be proactive.
+
+* The install script creates two setup scripts: `setupARTDAQDEMO` gets your environment ready for running artdaq. To do Spack development tasks, use `setup-env.sh`, which does not set up the artdaq build envrionment.
 
 *…to execute the downloading, building, and the running of the demo; the
 total space taken will be about 9 GB. Installation on Fermilab hosts
