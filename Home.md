@@ -2,8 +2,10 @@
 
 *Prologue: if you just want to see something run, and you’re on a system
 which is [[artdaq-ready]], execute these commands:*
+    url="https://raw.githubusercontent.com/art-daq/artdaq-demo/refs/heads/develop/tools/quick-spack-start.sh"
+    target=$(curl -s "$url")
 
-    wget https://raw.githubusercontent.com/art-daq/artdaq_demo/develop/tools/quick-spack-start.sh   
+    curl "https://raw.githubusercontent.com/art-daq/artdaq-demo/refs/heads/develop/tools/$target" -o quick-spack-start.sh
     chmod +x quick-spack-start.sh   
     ./quick-spack-start.sh        # get latest
 OR  
