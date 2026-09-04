@@ -3,7 +3,7 @@
 ## Prerequisite
 
 These steps assume that you have already installed the artdaq-demo
-packages using the steps listed on the [[Installing the demo]] page.
+packages using the steps listed on the [[Installing and building the demo]] page.
 
 ## Building the artdaq-demo software
 
