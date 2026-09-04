@@ -41,25 +41,20 @@ for up-to-date information, use the following Wiki links, starting with
 “[[A description of the demo system]]” :
 
 1.  [[A description of the demo system]]
-2.  [[Installing and building the demo]]
-3.  [[(Re)building the artdaq-demo package]]
-4.  [[Running a sample artdaq-demo system]]
-5.  [[A closer look - TRACEs and configuring]]
-6.  [[How to write a fragment generator]]
-7.  [[How to write an overlay class]]
-8.  Filtering, analyzing, and presenting your raw events: a closer look
-    at [[art modules]]
-9.  [[Creating an art module which saves the build time and version of
-    your package]]
-10. [[The artdaq-demo Examples]]
-11. [[Creating a new Fragment type]]
-12. [[artdaq in VM or container]], etc.
-13. [[Requirements for artdaq Demo]]
+1.  [[(Re)building the artdaq-demo package]]
+1.  [[Running a sample artdaq-demo system]]
+1.  [[A closer look - TRACEs and configuring]]
+1.  [[How to write a fragment generator]]
+1.  [[How to write an overlay class]]
+1.  Filtering, analyzing, and presenting your raw events: a closer look at [[art modules]]
+1.  [[Creating an art module which saves the build time and version of your package]]
+1. [[The artdaq-demo Examples]]
+1. [[Creating a new Fragment type]]
+1. [[artdaq in VM or container]], etc.
+1. [[Requirements for artdaq Demo]]
 
 ------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
-[[Setting up an artdaq-demo development area with MRB]]  
 [[artdaq-demo Release Notes]]  
-[[artdaq-demo-hdf5]]
